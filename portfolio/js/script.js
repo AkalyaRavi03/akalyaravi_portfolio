@@ -2,7 +2,7 @@
 const CONFIG = {
   email: "agal33826@gmail.com",           // TODO: add your real email
   formEndpoint: "https://formsubmit.co/ajax/agal33826@gmail.com",                          // e.g. "https://formspree.io/f/xxxxxxx"; empty = mailto fallback
-  resume: "assets/resume/resume_dp.pdf",
+  resume: "assets/resume/akalyaraviresume.pdf",
   roles: ["Aspiring Software Developer","Web Developer","AI & Data Science Student","Creative Problem Solver"],
   skills: {
     "Programming": ["Java","Python"],
