@@ -14,14 +14,42 @@ const CONFIG = {
   },
   // status: "Completed" | "Hackathon project" | "Pending". Drop a screenshot at the image path to show it. GitHub/Demo buttons appear only when a URL is set.
   projects: [
-    {title:"Smart Health Record Management System",status:"Completed",image:"assets/images/shr.png",github:"",demo:"https://smart-health-record-35t9.onrender.com/",
+    {title:"Smart Health Record Management System",status:"Completed",image:"assets/images/shr.png",github:"https://github.com/AkalyaRavi03/Smart-health-record",demo:"https://smart-health-record-35t9.onrender.com/",
      desc:"A web-based healthcare record management application designed to organize personal health records and manage important healthcare activities.",
      tech:["HTML","CSS","JavaScript","Node.js","Express.js","MongoDB"],
      features:["User authentication","Health record management","Medicine reminders","Appointment reminders","Emergency contacts","Browser notifications","Tamil and English voice reminders"]},
+     {
+     title: "SkillPrint",
+     status: "Completed",
+     image: "assets/images/skillprint.png",
+     github: "https://github.com/AkalyaRavi03/SkillPrint",
+     demo: "https://skillprint.onrender.com/",
+     desc: "A resume-based skill gap analysis system that extracts technical skills, identifies skill gaps, evaluates knowledge through assessments, and generates personalized learning roadmaps.",
+     tech: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB Atlas",
+    "Python",
+    "spaCy"
+  ],
+  features: [
+    "User authentication",
+    "Resume upload and skill extraction",
+    "NLP-based skill analysis",
+    "Skill gap identification",
+    "GitHub profile integration",
+    "Technical skill assessments",
+    "Personalized learning roadmap",
+    "Progress data persistence"
+  ]
+},
     {title:"Chandham AI",status:"Hackathon project",image:"assets/images/chan.jpeg",github:"",demo:"",
      desc:"A Tamil language technology project focused on analysing classical Tamil Venba poetic metre. Developed as a team project for Aurex'26.",
      tech:["Flutter","Dart","Tamil text processing","Speech-to-Text"],features:[]},
-    {title:"Food Hunt",status:"Completed",image:"assets/images/foodhunt.png",github:"",demo:"https://food-hunt-restaurant.netlify.app/",
+    {title:"Food Hunt",status:"Completed",image:"assets/images/foodhunt.png",github:"https://github.com/AkalyaRavi03/foodhunt",demo:"https://food-hunt-restaurant.netlify.app/",
      desc:"A restaurant and food ordering website that allows users to explore food items and interact with a shopping cart.",
      tech:["HTML","CSS","JavaScript","PHP","MySQL"],
      features:["Food listings","Shopping cart","Login and registration","Local storage","Backend integration"]},
@@ -49,6 +77,13 @@ const CONFIG = {
   achievements: [
     {tag:"Hackathon",title:"AUREX'26",sub:"Classical Tamil Digital Library Hackathon",
      text:"Participated as part of a team and worked collaboratively on a Venba metre analysis project.",project:"Chandham AI"},
+     {
+     tag: "Hackathon",
+     title: "MSME NATIONAL-LEVEL HACKATHON",
+     sub: "Qualified for the Second Round",
+     text: "Participated in a national-level MSME hackathon and successfully qualified for the second round as part of a team.",
+     project: ""
+},
     {tag:"Event coordination",title:"TALKATHON – COORDINATOR",sub:"Event coordinator",
      text:"Took on the Talkathon Coordinator role, supporting event coordination and organization.",project:""}
   ],
