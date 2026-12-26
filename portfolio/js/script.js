@@ -5,12 +5,12 @@ const CONFIG = {
   resume: "assets/resume/akalyaraviresume.pdf",
   roles: ["Aspiring Software Developer","Web Developer","AI & Data Science Student","Creative Problem Solver"],
   skills: {
-    "Programming": ["Java","Python"],
+    "Programming": ["Java","JavaScript","SQL","Python (Basics)"],
     "Frontend": ["HTML","CSS","JavaScript","Bootstrap"],
     "Backend": ["Node.js","Express.js","PHP"],
      "Mobile Development": ["Flutter","Dart"],
     "Database": ["MySQL","MongoDB"],
-    "Tools": ["Git","GitHub","VS Code"]
+    "Tools": ["GitHub","VS Code"]
   },
   // status: "Completed" | "Hackathon project" | "Pending". Drop a screenshot at the image path to show it. GitHub/Demo buttons appear only when a URL is set.
   projects: [
